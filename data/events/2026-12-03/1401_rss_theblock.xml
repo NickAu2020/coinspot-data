@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:atom="http://www.w3.org/2005/Atom"
+    xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+    xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+    xmlns:media="http://search.yahoo.com/mrss/"
+    >
+
+<channel>
+    <title>The Block</title>
+    <link>https://www.theblock.co</link>
+    <atom:link href="https://www.theblock.co/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://www.theblock.co/rss.xml?paged=2" rel="next" type="application/rss+xml" />
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+    <description>The Block features breaking Crypto news about Bitcoin, Blockchain, Web3, and DeFi from the web&#039;s most reliable source.</description>
+    <lastBuildDate>Thu, 03 Dec 2026 14:00:00 +0000</lastBuildDate>
+    <language>en-US</language>
+    <copyright>© 2026 THE BLOCK</copyright>
+    <generator>TheBlock</generator>
+    <ttl>5</ttl>
+    <sy:updatePeriod>hourly</sy:updatePeriod>
+    <sy:updateFrequency>1</sy:updateFrequency>
+    <image>
+        <url>https://www.tbstat.com/wp/uploads/2024/03/the-block-logo-wordmark-black.png</url>
+        <title>The Block</title>
+        <link>https://www.theblock.co</link>
+    </image>
+        <item>
+        <title><![CDATA[Lido expands into lending with checks for stolen crypto collateral]]></title>
+        <link>https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1503371245-e1796305819902.jpg" type="image/*" medium="image"/>        <guid isPermaLink="false">1013bc9d-545e-5fc9-9338-844359a66c40</guid>
+        <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+            <description><![CDATA[Lido has launched a lending platform that aims to stop users from borrowing against stolen crypto and address liquidity risks.]]></description>            <dc:creator><![CDATA[Yogita Khatri]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/defi"><![CDATA[DeFi]]></category>
+		<category domain="https://www.theblock.co/category/markets"><![CDATA[Markets]]></category>
+		<category domain="https://www.theblock.co/category/web3"><![CDATA[Web3]]></category>
+		<category domain="tag"><![CDATA[Lido Finance]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion]]></title>
+        <link>https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-866164372-scaled-e1796299251250.jpg" type="image/*" medium="image"/>        <guid isPermaLink="false">74175d3a-7a0d-586a-b73c-adf53245a9a3</guid>
+        <pubDate>Thu, 03 Dec 2026 12:21:24 +0000</pubDate>
+            <description><![CDATA[Analysts urged Bitcoin developers to swiftly agree on how to upgrade the network against future quantum attacks.]]></description>            <dc:creator><![CDATA[James Hunt]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/layer-1s"><![CDATA[Layer 1s]]></category>
+		<category domain="https://www.theblock.co/category/markets"><![CDATA[Markets]]></category>
+		<category domain="https://www.theblock.co/category/token-projects"><![CDATA[Token Projects]]></category>
+		<category domain="https://www.theblock.co/category/web3"><![CDATA[Web3]]></category>
+		<category domain="tag"><![CDATA[AI]]></category>
+		<category domain="tag"><![CDATA[Bitcoin]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report]]></title>
+        <link>https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Upbit_blue.png" type="image/*" medium="image"/>        <guid isPermaLink="false">756f42c3-2f72-54fa-a6c9-88e84ec636a3</guid>
+        <pubDate>Thu, 03 Dec 2026 11:03:30 +0000</pubDate>
+            <description><![CDATA[He also cited the South Korean government's proposal to cap major shareholders' stake in crypto exchanges as another reason for his departure.]]></description>            <dc:creator><![CDATA[Danny Park]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/companies"><![CDATA[Companies]]></category>
+		<category domain="https://www.theblock.co/category/policy"><![CDATA[Policy]]></category>
+		<category domain="https://www.theblock.co/category/regulation"><![CDATA[Regulation]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread]]></title>
+        <link>https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-17.png" type="image/*" medium="image"/>        <guid isPermaLink="false">5740067c-abfb-55f2-975c-4d111c59a514</guid>
+        <pubDate>Thu, 03 Dec 2026 10:45:13 +0000</pubDate>
+            <description><![CDATA[Elon Musk says Bitcoin remains safe "for now" after U.S. officials and tech giants urge faster post-quantum upgrades.]]></description>            <dc:creator><![CDATA[Brian Danga]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/companies"><![CDATA[Companies]]></category>
+		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/layer-1s"><![CDATA[Layer 1s]]></category>
+		<category domain="https://www.theblock.co/category/markets"><![CDATA[Markets]]></category>
+		<category domain="https://www.theblock.co/category/nfts-gaming-and-metaverse"><![CDATA[Metaverse & NFT]]></category>
+		<category domain="https://www.theblock.co/category/companies-people"><![CDATA[People]]></category>
+		<category domain="https://www.theblock.co/category/policy-people"><![CDATA[People]]></category>
+		<category domain="https://www.theblock.co/category/metaverse-and-nft-people"><![CDATA[People]]></category>
+		<category domain="https://www.theblock.co/category/policy"><![CDATA[Policy]]></category>
+		<category domain="https://www.theblock.co/category/regulation"><![CDATA[Regulation]]></category>
+		<category domain="https://www.theblock.co/category/token-projects"><![CDATA[Token Projects]]></category>
+		<category domain="tag"><![CDATA[Bitcoin]]></category>
+		<category domain="tag"><![CDATA[Elon Musk]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[Bitcoin OG addresses wake up from decade-plus dormancy as analysts link activity to AI-quantum concerns]]></title>
+        <link>https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-8x1m8LytApU-unsplash-scaled-e1796288948172.jpg" type="image/*" medium="image"/>        <guid isPermaLink="false">f2df7322-dbfe-5584-8a61-e876ad611a85</guid>
+        <pubDate>Thu, 03 Dec 2026 09:55:28 +0000</pubDate>
+            <description><![CDATA[Analysts linked the wave of transfers to the ongoing discussions of a potential AI-quantum computing threat to crypto.]]></description>            <dc:creator><![CDATA[Danny Park and James Hunt]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/defi"><![CDATA[DeFi]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing]]></title>
+        <link>https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2306499269-594x594-1-e1796280025144.jpg" type="image/*" medium="image"/>        <guid isPermaLink="false">aa36a0d3-e2ab-5e56-af8e-c95d57db7226</guid>
+        <pubDate>Thu, 03 Dec 2026 06:54:20 +0000</pubDate>
+            <description><![CDATA[The loan comes ahead of Trump Media's proposed all-stock merger with fusion energy company TAE Technologies.]]></description>            <dc:creator><![CDATA[Danny Park]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/companies"><![CDATA[Companies]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more]]></title>
+        <link>https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2281448316.jpg" type="image/*" medium="image"/>        <guid isPermaLink="false">3c8c79f8-8f11-5b2a-83f2-0fb6756ac81d</guid>
+        <pubDate>Thu, 03 Dec 2026 05:40:00 +0000</pubDate>
+            <description><![CDATA[In today's newsletter, CryptoQuant warns of $50,000 bitcoin; OCC plans to examine World Liberty's USD1; and more.]]></description>            <dc:creator><![CDATA[Yogita Khatri]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy]]></title>
+        <link>https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2257677415.jpg" type="image/*" medium="image"/>        <guid isPermaLink="false">423caec8-1c67-5a71-b544-8f02fb7f283b</guid>
+        <pubDate>Wed, 02 Dec 2026 21:42:20 +0000</pubDate>
+            <description><![CDATA[Ripple Chief Legal Officer Stuart Alderoty said he is not rushing in with an agenda post-Clarity Act post November midterm elections.]]></description>            <dc:creator><![CDATA[Sarah Wynn]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/congress"><![CDATA[Congress]]></category>
+		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/policy-people"><![CDATA[People]]></category>
+		<category domain="https://www.theblock.co/category/policy"><![CDATA[Policy]]></category>
+		<category domain="https://www.theblock.co/category/regulation"><![CDATA[Regulation]]></category>
+		<category domain="https://www.theblock.co/category/us-policymaking"><![CDATA[U.S. Policymaking]]></category>
+		<category domain="tag"><![CDATA[CFTC]]></category>
+		<category domain="tag"><![CDATA[Clarity Act]]></category>
+		<category domain="tag"><![CDATA[Ripple]]></category>
+		<category domain="tag"><![CDATA[SEC]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’]]></title>
+        <link>https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2290505696-scaled.jpg" type="image/*" medium="image"/>        <guid isPermaLink="false">4d90e3f5-70e8-5fda-ba73-abe9f528c086</guid>
+        <pubDate>Wed, 02 Dec 2026 20:58:16 +0000</pubDate>
+            <description><![CDATA[The lawsuit points back to two 2022 propositions that would have legalized sports betting in California, both of which were voted down.]]></description>            <dc:creator><![CDATA[Kyle Baird]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/companies"><![CDATA[Companies]]></category>
+		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/defi"><![CDATA[DeFi]]></category>
+		<category domain="https://www.theblock.co/category/legal"><![CDATA[Legal]]></category>
+		<category domain="https://www.theblock.co/category/markets"><![CDATA[Markets]]></category>
+		<category domain="https://www.theblock.co/category/policy"><![CDATA[Policy]]></category>
+		<category domain="https://www.theblock.co/category/regulation"><![CDATA[Regulation]]></category>
+		<category domain="tag"><![CDATA[CFTC]]></category>
+		<category domain="tag"><![CDATA[Kalshi]]></category>
+		<category domain="tag"><![CDATA[Lawsuits]]></category>
+		<category domain="tag"><![CDATA[Prediction Markets]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research]]></title>
+        <link>https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2281093568-scaled.jpg" type="image/*" medium="image"/>        <guid isPermaLink="false">7535bdab-574c-5697-8c01-b5a34ca3cac9</guid>
+        <pubDate>Wed, 02 Dec 2026 19:55:30 +0000</pubDate>
+            <description><![CDATA[The NSA urged U.S. national security systems to speed up the move to post-quantum cryptography and CNSA 2.0, days after Anthropic's lattice research.]]></description>            <dc:creator><![CDATA[Jason Shubnell]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/defi"><![CDATA[DeFi]]></category>
+		<category domain="https://www.theblock.co/category/policy"><![CDATA[Policy]]></category>
+		<category domain="https://www.theblock.co/category/regulation"><![CDATA[Regulation]]></category>
+		<category domain="https://www.theblock.co/category/web3"><![CDATA[Web3]]></category>
+		<category domain="tag"><![CDATA[Crypto]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak]]></title>
+        <link>https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1339662679.jpg" type="image/*" medium="image"/>        <guid isPermaLink="false">e6553d05-25cb-561c-a338-b0140a38311c</guid>
+        <pubDate>Wed, 02 Dec 2026 19:37:24 +0000</pubDate>
+            <description><![CDATA[The price of bitcoin could fall toward $50,000 if demand stays weak, CryptoQuant said, pointing to $53,000 as the main level of support.]]></description>            <dc:creator><![CDATA[Yogita Khatri]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/equities"><![CDATA[Equities]]></category>
+		<category domain="https://www.theblock.co/category/layer-1s"><![CDATA[Layer 1s]]></category>
+		<category domain="https://www.theblock.co/category/markets"><![CDATA[Markets]]></category>
+		<category domain="https://www.theblock.co/category/token-projects"><![CDATA[Token Projects]]></category>
+		<category domain="tag"><![CDATA[Analyst Reports]]></category>
+		<category domain="tag"><![CDATA[Bitcoin]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul]]></title>
+        <link>https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-489468026-scaled.jpg" type="image/*" medium="image"/>        <guid isPermaLink="false">72b8cc4d-8d38-5549-a73b-00a0227856bc</guid>
+        <pubDate>Wed, 02 Dec 2026 19:10:50 +0000</pubDate>
+            <description><![CDATA[Telegram is growing its onchain ecosystem as TON shifts its focus toward Gram's utility.]]></description>            <dc:creator><![CDATA[Kyle Baird]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/companies"><![CDATA[Companies]]></category>
+		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/crypto-infrastructure"><![CDATA[Crypto Infrastructure]]></category>
+		<category domain="https://www.theblock.co/category/defi"><![CDATA[DeFi]]></category>
+		<category domain="https://www.theblock.co/category/web3"><![CDATA[Web3]]></category>
+		<category domain="tag"><![CDATA[AI]]></category>
+		<category domain="tag"><![CDATA[Prediction Markets]]></category>
+		<category domain="tag"><![CDATA[Staking]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[B2C2 wins BitLicense for New York OTC crypto trading]]></title>
+        <link>https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2292917234-scaled.jpg" type="image/*" medium="image"/>        <guid isPermaLink="false">e57eb466-c452-5248-856f-eee44743f46e</guid>
+        <pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
+            <description><![CDATA[B2C2 has secured a BitLicense for its U.S. business, opening its OTC spot trading services to New York institutions.]]></description>            <dc:creator><![CDATA[James Hunt]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/companies"><![CDATA[Companies]]></category>
+		<category domain="https://www.theblock.co/category/policy-people"><![CDATA[People]]></category>
+		<category domain="https://www.theblock.co/category/policy"><![CDATA[Policy]]></category>
+		<category domain="https://www.theblock.co/category/regulation"><![CDATA[Regulation]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million]]></title>
+        <link>https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image.jpeg" type="image/*" medium="image"/>        <guid isPermaLink="false">7e6bd52e-e9ff-5560-86c0-dbfca35595af</guid>
+        <pubDate>Wed, 02 Dec 2026 17:10:01 +0000</pubDate>
+            <description><![CDATA[GoMining paid $7M for the 17 MW Caprock Bitcoin mining site in Reeves County, Texas. It's the firm's first wholly owned U.S. facility.]]></description>            <dc:creator><![CDATA[Jason Shubnell]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/companies"><![CDATA[Companies]]></category>
+		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/crypto-infrastructure"><![CDATA[Crypto Infrastructure]]></category>
+		<category domain="https://www.theblock.co/category/deals"><![CDATA[Deals]]></category>
+		<category domain="https://www.theblock.co/category/infrastructure"><![CDATA[Infrastructure]]></category>
+		<category domain="tag"><![CDATA[Mining]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[Alpaca wins FINRA approval to custody and clear tokenized stocks]]></title>
+        <link>https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-971601256-scaled.jpg" type="image/*" medium="image"/>        <guid isPermaLink="false">ad5f36c4-4e34-5881-b66a-d20c9abfb766</guid>
+        <pubDate>Wed, 02 Dec 2026 16:50:18 +0000</pubDate>
+            <description><![CDATA[Alpaca won FINRA approval to custody and clear digital asset securities, holding tokenized stocks and underlying shares for broker partners.]]></description>            <dc:creator><![CDATA[Jason Shubnell]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/defi"><![CDATA[DeFi]]></category>
+		<category domain="https://www.theblock.co/category/markets"><![CDATA[Markets]]></category>
+		<category domain="https://www.theblock.co/category/policy"><![CDATA[Policy]]></category>
+		<category domain="https://www.theblock.co/category/regulation"><![CDATA[Regulation]]></category>
+		<category domain="https://www.theblock.co/category/web3"><![CDATA[Web3]]></category>
+		<category domain="tag"><![CDATA[Tokenization]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[Bitmine Chairman Tom Lee makes first open-market BMNR buy in 16 months]]></title>
+        <link>https://www.theblock.co/news/markets/2026-12-02-bitmine-tom-lee-first-open-market-bmnr-buy-16-months-449036</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2257213955-scaled.jpg" type="image/*" medium="image"/>        <guid isPermaLink="false">f59241ec-8a4d-5270-9585-85dba9f21ba0</guid>
+        <pubDate>Wed, 02 Dec 2026 15:21:15 +0000</pubDate>
+            <description><![CDATA[Tom Lee, cofounder of Fundstrat and chairman of Bitmine, now holds roughly $10.3 million worth of BMNR common stock.]]></description>            <dc:creator><![CDATA[Kyle Baird]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/companies"><![CDATA[Companies]]></category>
+		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/deals"><![CDATA[Deals]]></category>
+		<category domain="https://www.theblock.co/category/layer-1s"><![CDATA[Layer 1s]]></category>
+		<category domain="https://www.theblock.co/category/markets"><![CDATA[Markets]]></category>
+		<category domain="https://www.theblock.co/category/nfts-gaming-and-metaverse"><![CDATA[Metaverse & NFT]]></category>
+		<category domain="https://www.theblock.co/category/crypto-ecosystems-people"><![CDATA[People]]></category>
+		<category domain="https://www.theblock.co/category/companies-people"><![CDATA[People]]></category>
+		<category domain="https://www.theblock.co/category/markets-people"><![CDATA[People]]></category>
+		<category domain="https://www.theblock.co/category/policy-people"><![CDATA[People]]></category>
+		<category domain="https://www.theblock.co/category/deals-people"><![CDATA[People]]></category>
+		<category domain="https://www.theblock.co/category/metaverse-and-nft-people"><![CDATA[People]]></category>
+		<category domain="https://www.theblock.co/category/policy"><![CDATA[Policy]]></category>
+		<category domain="https://www.theblock.co/category/public-equities"><![CDATA[Public Equities]]></category>
+		<category domain="https://www.theblock.co/category/token-projects"><![CDATA[Token Projects]]></category>
+		<category domain="tag"><![CDATA[BitMine]]></category>
+		<category domain="tag"><![CDATA[Crypto Treasuries]]></category>
+		<category domain="tag"><![CDATA[Ethereum]]></category>
+		<category domain="tag"><![CDATA[Tom Lee]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[FBI warns fake European VCs are targeting US startups in crypto theft scheme]]></title>
+        <link>https://www.theblock.co/news/regulation/2026-12-02-fbi-warns-fake-european-vcs-are-targeting-us-startups-in-crypto-theft-scheme-449026</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2306557404-copy-scaled.png" type="image/*" medium="image"/>        <guid isPermaLink="false">e8946268-d6ae-5401-b06e-bbbb48a92275</guid>
+        <pubDate>Wed, 02 Dec 2026 14:55:14 +0000</pubDate>
+            <description><![CDATA[The FBI warned that fake European venture capitalists are stealing cryptocurrency from U.S. startups through purported investment deals.]]></description>            <dc:creator><![CDATA[James Hunt]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/legal"><![CDATA[Legal]]></category>
+		<category domain="https://www.theblock.co/category/policy"><![CDATA[Policy]]></category>
+		<category domain="https://www.theblock.co/category/regulation"><![CDATA[Regulation]]></category>
+		<category domain="https://www.theblock.co/category/web3"><![CDATA[Web3]]></category>
+		<category domain="tag"><![CDATA[Crime]]></category>
+		<category domain="tag"><![CDATA[Crypto]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[NFTs and Gaming Explained]]></title>
+        <link>https://www.theblock.co/learn/campus/nfts-and-gaming-explained-445490</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/cover-16x9-9.png" type="image/*" medium="image"/>        <guid isPermaLink="false">09dbb967-0275-533d-8886-1961fea856b2</guid>
+        <pubDate>Wed, 02 Dec 2026 14:43:45 +0000</pubDate>
+            <description><![CDATA[NFTs and Gaming 101 explains what NFTs are and how they work, from non-fungibility and token standards like ERC-721 and ERC-1155 to marketplaces, metadata, royalties, soulbound tokens, and how NFTs power in-game items and Web3 game economies.]]></description>            <dc:creator><![CDATA[The Block Research]]></dc:creator>
+        <content:encoded/>
+        		<category domain="tag"><![CDATA[101]]></category>
+		<category domain="tag"><![CDATA[campus]]></category>
+		<category domain="tag"><![CDATA[gaming]]></category>
+		<category domain="tag"><![CDATA[NFTs]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[StoneX raises Hut 8 price target to $183 on $7.2 billion AI data center lease]]></title>
+        <link>https://www.theblock.co/news/business/2026-12-02-stonex-raises-hut-8-price-target-183-on-7-2-billion-ai-data-center-lease-449025</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-16.png" type="image/*" medium="image"/>        <guid isPermaLink="false">4ed33dff-6a8d-57b9-b7ce-3703c1b9de47</guid>
+        <pubDate>Wed, 02 Dec 2026 14:42:53 +0000</pubDate>
+            <description><![CDATA[StoneX raised Hut 8's target to $183, citing a $7.2 billion AI deal and a favorable American Bitcoin transaction.]]></description>            <dc:creator><![CDATA[Brian Danga]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/companies"><![CDATA[Companies]]></category>
+		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/equities"><![CDATA[Equities]]></category>
+		<category domain="https://www.theblock.co/category/markets"><![CDATA[Markets]]></category>
+		<category domain="https://www.theblock.co/category/web3"><![CDATA[Web3]]></category>
+		<category domain="tag"><![CDATA[AI]]></category>
+		<category domain="tag"><![CDATA[Analyst Reports]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+        <item>
+        <title><![CDATA[Bitcoin could trade between $60,000 and $90,000 in 2027, CoinShares says, as analysts flag recovery hurdles]]></title>
+        <link>https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016</link>
+        <media:content url="https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1347527842-scaled-e1796216942417.jpg" type="image/*" medium="image"/>        <guid isPermaLink="false">92f6ade2-a5cf-51d6-baf8-de3a6b428d85</guid>
+        <pubDate>Wed, 02 Dec 2026 13:43:27 +0000</pubDate>
+            <description><![CDATA[CoinShares expects bitcoin to stay broadly within the $60,000 to $90,000 range in 2027 until inflation falls.]]></description>            <dc:creator><![CDATA[James Hunt]]></dc:creator>
+        <content:encoded/>
+        		<category domain="https://www.theblock.co/category/crypto-ecosystems"><![CDATA[Crypto Ecosystems]]></category>
+		<category domain="https://www.theblock.co/category/equities"><![CDATA[Equities]]></category>
+		<category domain="https://www.theblock.co/category/funds"><![CDATA[Funds]]></category>
+		<category domain="https://www.theblock.co/category/layer-1s"><![CDATA[Layer 1s]]></category>
+		<category domain="https://www.theblock.co/category/markets"><![CDATA[Markets]]></category>
+		<category domain="https://www.theblock.co/category/token-projects"><![CDATA[Token Projects]]></category>
+		<category domain="tag"><![CDATA[Analyst Reports]]></category>
+		<category domain="tag"><![CDATA[Bitcoin]]></category>
+		<category domain="tag"><![CDATA[Bitcoin ETF]]></category>
+		<category domain="https://www.theblock.co/">News</category>
+                </item>
+    </channel>
+</rss>
