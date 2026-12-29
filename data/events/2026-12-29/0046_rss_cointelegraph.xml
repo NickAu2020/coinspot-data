@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/">
+  <channel>
+    <title>Cointelegraph.com News</title>
+    <link>https://cointelegraph.com</link>
+    <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
+    <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
+    <generator>cointelegraph.com</generator>
+    <lastBuildDate>Tue, 29 Dec 2026 00:39:20 +0000</lastBuildDate>
+    <language>en</language>
+    <sy:updatePeriod>hourly</sy:updatePeriod>
+    <sy:updateFrequency>1</sy:updateFrequency>
+    <image>
+      <title>Cointelegraph.com News</title>
+      <link>https://cointelegraph.com</link>
+      <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
+      <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
+    </image>
+    <item>
+      <title>Aave proposal seeks to accelerate $477M leveraged ETH unwind</title>
+      <pubDate>Tue, 29 Dec 2026 00:20:45 +0000</pubDate>
+      <atom:updated>Tue, 29 Dec 2026 00:38:17 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind</guid>
+      <link><![CDATA[https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZG9ZX4ABK8MG5KYEXJBMH6/hi-japan-what-is-aave.jpg" alt="Aave proposal seeks to accelerate $477M leveraged ETH unwind" class="type:primaryImage"></p><p>Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZG9ZX4ABK8MG5KYEXJBMH6/hi-japan-what-is-aave.jpg" fileSize="314666" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZG9ZX4ABK8MG5KYEXJBMH6/hi-japan-what-is-aave.jpg" length="314666" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Mon, 28 Dec 2026 21:59:07 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:59:18 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Ana Paula Pereira</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitget Wallet denies breach after discovery of fake AI agent tools</title>
+      <pubDate>Mon, 28 Dec 2026 21:14:45 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 22:00:46 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZ5JS0HKNFAFYF7ZADZPX2N/hi-can-ai-bots-verify-you.png" alt="Bitget Wallet denies breach after discovery of fake AI agent tools" class="type:primaryImage"></p><p>Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZ5JS0HKNFAFYF7ZADZPX2N/hi-can-ai-bots-verify-you.png" fileSize="1432591" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZ5JS0HKNFAFYF7ZADZPX2N/hi-can-ai-bots-verify-you.png" length="1432591" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Aave approves up to $63M to settle Kelp exploit debt on Ethereum</title>
+      <pubDate>Mon, 28 Dec 2026 20:56:12 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:51:15 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum</guid>
+      <link><![CDATA[https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png" alt="Aave approves up to $63M to settle Kelp exploit debt on Ethereum" class="type:primaryImage"></p><p>The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png" fileSize="3330478" type="image/png" medium="image" height="966" width="1450">
+        <caption>ghost covering a hole in the wall</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">ghost covering a hole in the wall</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png" length="3330478" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Ethereum L2 HPP to shut down mainnet, migrate to Base</title>
+      <pubDate>Mon, 28 Dec 2026 19:40:06 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:52:31 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base</guid>
+      <link><![CDATA[https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png" alt="Ethereum L2 HPP to shut down mainnet, migrate to Base" class="type:primaryImage"></p><p>The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png" fileSize="1394287" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png" length="1394287" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses</title>
+      <pubDate>Mon, 28 Dec 2026 19:17:10 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:51:22 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses</guid>
+      <link><![CDATA[https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg" alt="Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses" class="type:primaryImage"></p><p>Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg" fileSize="594349" type="image/jpeg" medium="image" height="1365" width="2048">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg" length="594349" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks</title>
+      <pubDate>Mon, 28 Dec 2026 16:43:29 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:43:32 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp" alt="Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks" class="type:primaryImage"></p><p>The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp" fileSize="65222" type="image/webp" medium="image" height="640" width="960">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp" length="65222" type="image/webp"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Strategy pauses Bitcoin purchases, buys back $243M in STRC shares</title>
+      <pubDate>Mon, 28 Dec 2026 14:17:03 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:43:32 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase</guid>
+      <link><![CDATA[https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20FPT8H132TZGKAJWQX1YBC/hi-michael-saylors-bitcoin-obsession-how-it-all-started-1.jpg" alt="Strategy pauses Bitcoin purchases, buys back $243M in STRC shares" class="type:primaryImage"></p><p>Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20FPT8H132TZGKAJWQX1YBC/hi-michael-saylors-bitcoin-obsession-how-it-all-started-1.jpg" fileSize="553433" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20FPT8H132TZGKAJWQX1YBC/hi-michael-saylors-bitcoin-obsession-how-it-all-started-1.jpg" length="553433" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Vietnam grants first crypto exchange license to SCEX</title>
+      <pubDate>Mon, 28 Dec 2026 13:48:41 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:52:31 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex</guid>
+      <link><![CDATA[https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYAYQFSH80C5XR59W3SZC4Y/hi-why-vietnam-is-one-of-the-most-crypto-friendly-countries-in-the-world.jpg" alt="Vietnam grants first crypto exchange license to SCEX" class="type:primaryImage"></p><p>Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYAYQFSH80C5XR59W3SZC4Y/hi-why-vietnam-is-one-of-the-most-crypto-friendly-countries-in-the-world.jpg" fileSize="520769" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYAYQFSH80C5XR59W3SZC4Y/hi-why-vietnam-is-one-of-the-most-crypto-friendly-countries-in-the-world.jpg" length="520769" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>South Korea plans quantum-risk checks for crypto listings in H2 2027</title>
+      <pubDate>Mon, 28 Dec 2026 13:02:24 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:52:28 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027</guid>
+      <link><![CDATA[https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY9ZCQBN5Y4T029XFD7B30A/south-korea-crypto-2.jpg" alt="South Korea plans quantum-risk checks for crypto listings in H2 2027" class="type:primaryImage"></p><p>Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY9ZCQBN5Y4T029XFD7B30A/south-korea-crypto-2.jpg" fileSize="765950" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY9ZCQBN5Y4T029XFD7B30A/south-korea-crypto-2.jpg" length="765950" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>eCash warns Cashtab breach may have exposed users’ seed phrases</title>
+      <pubDate>Mon, 28 Dec 2026 12:16:09 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:51:15 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases</guid>
+      <link><![CDATA[https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M523JDGKG0QK3TC6NKTCP3GA/crimes-code-tweezers-theft-hack-hacker-red-wallet-2.jpg" alt="eCash warns Cashtab breach may have exposed users’ seed phrases" class="type:primaryImage"></p><p>eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M523JDGKG0QK3TC6NKTCP3GA/crimes-code-tweezers-theft-hack-hacker-red-wallet-2.jpg" fileSize="785419" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M523JDGKG0QK3TC6NKTCP3GA/crimes-code-tweezers-theft-hack-hacker-red-wallet-2.jpg" length="785419" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Can crypto self-custody survive the next decade?</title>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 22:01:15 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JAWJ0BDTNGY0NZXAEJWN1Y/1-46.png" alt="Can crypto self-custody survive the next decade?" class="type:primaryImage"></p><p>After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JAWJ0BDTNGY0NZXAEJWN1Y/1-46.png" fileSize="3247219" type="image/png" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JAWJ0BDTNGY0NZXAEJWN1Y/1-46.png" length="3247219" type="image/png"/>
+      <category>Magazine</category>
+    </item>
+    <item>
+      <title>UK clarifies when 0.5% transfer tax applies to tokenized funds</title>
+      <pubDate>Mon, 28 Dec 2026 11:56:31 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:52:31 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax</guid>
+      <link><![CDATA[https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY2GCERNXRVFSCSED3Q245G/hi-how-you-could-save-money-when-reporting-crypto-taxes.jpg" alt="UK clarifies when 0.5% transfer tax applies to tokenized funds" class="type:primaryImage"></p><p>HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY2GCERNXRVFSCSED3Q245G/hi-how-you-could-save-money-when-reporting-crypto-taxes.jpg" fileSize="546418" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY2GCERNXRVFSCSED3Q245G/hi-how-you-could-save-money-when-reporting-crypto-taxes.jpg" length="546418" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Nomura agrees to sell crypto subsidiary Laser Digital to Marex</title>
+      <pubDate>Mon, 28 Dec 2026 11:39:47 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:43:32 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027</guid>
+      <link><![CDATA[https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY3H29SXQV3PW4KZ1QZ4EGP/japan-stablecoin-sakura-spring-business.jpg" alt="Nomura agrees to sell crypto subsidiary Laser Digital to Marex" class="type:primaryImage"></p><p>Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY3H29SXQV3PW4KZ1QZ4EGP/japan-stablecoin-sakura-spring-business.jpg" fileSize="659282" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY3H29SXQV3PW4KZ1QZ4EGP/japan-stablecoin-sakura-spring-business.jpg" length="659282" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week</title>
+      <pubDate>Mon, 28 Dec 2026 10:36:35 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:51:15 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY1GBTG57Q5PJ0PV79Q7XZ8/coin-bitcoin-scream-price-960x640.webp" alt="Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week" class="type:primaryImage"></p><p>Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY1GBTG57Q5PJ0PV79Q7XZ8/coin-bitcoin-scream-price-960x640.webp" fileSize="87584" type="image/webp" medium="image" height="640" width="960">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY1GBTG57Q5PJ0PV79Q7XZ8/coin-bitcoin-scream-price-960x640.webp" length="87584" type="image/webp"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>GOPAX partially resumes crypto deposits and withdrawals after 52-day halt</title>
+      <pubDate>Mon, 28 Dec 2026 10:02:14 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:52:27 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day</guid>
+      <link><![CDATA[https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg" alt="GOPAX partially resumes crypto deposits and withdrawals after 52-day halt" class="type:primaryImage"></p><p>The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg" fileSize="640769" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg" length="640769" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>China warns of crypto mining malware targeting AI developers</title>
+      <pubDate>Mon, 28 Dec 2026 08:33:45 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:51:22 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies</guid>
+      <link><![CDATA[https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXSA20Z7EBYVCZHVSQMKE0D/hi-mining-malware.jpg" alt="China warns of crypto mining malware targeting AI developers" class="type:primaryImage"></p><p>The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXSA20Z7EBYVCZHVSQMKE0D/hi-mining-malware.jpg" fileSize="406426" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXSA20Z7EBYVCZHVSQMKE0D/hi-mining-malware.jpg" length="406426" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>No ‘Merry Christmas’ for crypto as holiday hacks hit record high</title>
+      <pubDate>Mon, 28 Dec 2026 04:50:19 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 22:01:15 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high</guid>
+      <link><![CDATA[https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg" alt="No ‘Merry Christmas’ for crypto as holiday hacks hit record high" class="type:primaryImage"></p><p>At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg" fileSize="368373" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg" length="368373" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin slips to $48.5K as Christmas rally loses steam again</title>
+      <pubDate>Mon, 28 Dec 2026 03:28:24 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:52:29 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg" alt="Bitcoin slips to $48.5K as Christmas rally loses steam again" class="type:primaryImage"></p><p>Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg" fileSize="343061" type="image/jpeg" medium="image" height="966" width="1449">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg" length="343061" type="image/jpeg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest</title>
+      <pubDate>Mon, 28 Dec 2026 01:41:23 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 22:00:46 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png" alt="Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest" class="type:primaryImage"></p><p>Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png" fileSize="3103150" type="image/png" medium="image" height="941" width="1672">
+        <caption>A Santa-clad Grinch carries a sack of cryptocurrency from a breached vault beside a Christmas tree.</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">A Santa-clad Grinch carries a sack of cryptocurrency from a breached vault beside a Christmas tree.</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png" length="3103150" type="image/png"/>
+      <category>Magazine</category>
+    </item>
+    <item>
+      <title>The $10B question: Where is crypto safe after 2026?</title>
+      <pubDate>Sun, 27 Dec 2026 18:00:00 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 22:00:46 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png" alt="The $10B question: Where is crypto safe after 2026?" class="type:primaryImage"></p><p>A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png" fileSize="2282740" type="image/png" medium="image" height="966" width="1450">
+        <caption>vault on someone's screen</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">vault on someone's screen</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png" length="2282740" type="image/png"/>
+      <category>Magazine</category>
+    </item>
+    <item>
+      <title>The West is building walls. Build your plan B first</title>
+      <pubDate>Sun, 27 Dec 2026 14:00:00 +0000</pubDate>
+      <atom:updated>Sun, 27 Dec 2026 15:38:17 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first</guid>
+      <link><![CDATA[https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg" alt="The West is building walls. Build your plan B first" class="type:primaryImage"></p><p>I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.</p>]]></description>
+      <dc:creator>Cointelegraph by Efrat Fenigson</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg" fileSize="439777" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg" length="439777" type="image/jpeg"/>
+      <category>Opinion</category>
+    </item>
+    <item>
+      <title>Bitcoin’s government adoption came with a hefty price tag in 2026</title>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+      <atom:updated>Sun, 27 Dec 2026 15:38:17 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png" alt="Bitcoin’s government adoption came with a hefty price tag in 2026" class="type:primaryImage"></p><p>Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png" fileSize="3729643" type="image/png" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png" length="3729643" type="image/png"/>
+      <category>Magazine</category>
+    </item>
+    <item>
+      <title>US crypto regulation: The year in review and what’s at stake in 2027</title>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 16:40:24 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg" alt="US crypto regulation: The year in review and what’s at stake in 2027" class="type:primaryImage"></p><p>US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg" fileSize="387753" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg" length="387753" type="image/jpeg"/>
+      <category>Magazine</category>
+    </item>
+    <item>
+      <title>EU’s MiCA crypto register shows cracks 2 years after rollout</title>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 03:05:13 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png" alt="EU’s MiCA crypto register shows cracks 2 years after rollout" class="type:primaryImage"></p><p>ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png" fileSize="3283807" type="image/png" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png" length="3283807" type="image/png"/>
+      <category>Magazine</category>
+    </item>
+    <item>
+      <title>Lido operator Launchnodes to exit Ethereum validators following security breach</title>
+      <pubDate>Fri, 25 Dec 2026 21:50:46 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 03:07:48 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach</guid>
+      <link><![CDATA[https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg" alt="Lido operator Launchnodes to exit Ethereum validators following security breach" class="type:primaryImage"></p><p>An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.</p>]]></description>
+      <dc:creator>Cointelegraph by Ana Paula Pereira</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg" fileSize="829239" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg" length="829239" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin went mainstream, but can it stay revolutionary?</title>
+      <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
+      <atom:updated>Fri, 25 Dec 2026 20:56:49 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg" alt="Bitcoin went mainstream, but can it stay revolutionary?" class="type:primaryImage"></p><p>As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg" fileSize="368670" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg" length="368670" type="image/jpeg"/>
+      <category>Magazine</category>
+    </item>
+    <item>
+      <title>Bitcoin taps $50K, but Glassnode warns the market bottom may not be in</title>
+      <pubDate>Fri, 25 Dec 2026 16:04:58 +0000</pubDate>
+      <atom:updated>Fri, 25 Dec 2026 20:56:45 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp" alt="Bitcoin taps $50K, but Glassnode warns the market bottom may not be in" class="type:primaryImage"></p><p>Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp" fileSize="143642" type="image/webp" medium="image" height="640" width="960">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp" length="143642" type="image/webp"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Coinbase confirms exploit on Christmas, says user funds safe</title>
+      <pubDate>Fri, 25 Dec 2026 13:31:41 +0000</pubDate>
+      <atom:updated>Fri, 25 Dec 2026 20:56:46 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe</guid>
+      <link><![CDATA[https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" alt="Coinbase confirms exploit on Christmas, says user funds safe" class="type:primaryImage"></p><p>Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" fileSize="2106210" type="image/png" medium="image" height="1024" width="1536">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" length="2106210" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin taps $50K for first time in 2 weeks as Santa rally holds</title>
+      <pubDate>Fri, 25 Dec 2026 09:42:25 +0000</pubDate>
+      <atom:updated>Fri, 25 Dec 2026 20:56:47 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png" alt="Bitcoin taps $50K for first time in 2 weeks as Santa rally holds" class="type:primaryImage"></p><p>Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png" fileSize="1574926" type="image/png" medium="image" height="640" width="960">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png" length="1574926" type="image/png"/>
+      <category>Markets</category>
+    </item>
+  </channel>
+</rss>
